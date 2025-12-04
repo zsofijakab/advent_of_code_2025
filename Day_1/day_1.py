@@ -12,15 +12,11 @@ dial = 50
 password = 0
 
 for command in commands:
-    print(command)
     if command[0] == "L":
         dial = (dial-command[1])%100
     else:
         dial = (dial+command[1])%100
     if dial ==0:
         password+=1
-
-    print(dial)
-    print(password)
 
 print(password)
